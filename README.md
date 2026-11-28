@@ -5,8 +5,8 @@ day 1 solutions:\
     - Part 2: 46584630\
 day 2 solutions:\
 '''
-    Part 1: \
-    Part 2: \
+Part 1: \
+Part 2: \
 '''
 day 3 solutions:\
     Part 1: \
