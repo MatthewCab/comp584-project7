@@ -13,11 +13,11 @@
     - Part 1: 233
     - Part 2: 111
 5. day 5 solutions:
-    - Part 1: 
-    - Part 2: 
+    - Part 1: 928
+    - Part 2: 610
 6. day 6 solutions:
-    - Part 1: 
-    - Part 2: 
+    - Part 1: 6532
+    - Part 2: 3427
 7. day 7 solutions:
     - Part 1: 
     - Part 2: 
