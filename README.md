@@ -19,14 +19,14 @@
     - Part 1: 6532
     - Part 2: 3427
 7. day 7 solutions:
-    - Part 1: 
-    - Part 2: 
+    - Part 1: 287
+    - Part 2: 48160
 8. day 8 solutions:
-    - Part 1: 
-    - Part 2: 
+    - Part 1: 1384
+    - Part 2: 761
 9. day 9 solutions:
-    - Part 1: 
-    - Part 2: 
+    - Part 1: 756008079
+    - Part 2: 93727241
 10. day 10 solutions:
-    - Part 1: 
-    - Part 2: 
+    - Part 1: 3034
+    - Part 2: 259172170858496
