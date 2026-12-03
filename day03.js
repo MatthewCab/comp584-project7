@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-//read input from text files for day 2
+//read input from text files for day 3
 const input = fs.readFileSync('./text files/day03-input.txt', 'utf8');
 //separate each line
 const spaces = input.trim().split(/\r?\n/);
